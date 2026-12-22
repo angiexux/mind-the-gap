@@ -1,0 +1,7 @@
+# Working files: kept locally, not part of the website
+*.docx
+/*.xlsx
+/*.jpg
+/*.webp
+/backup/
+.DS_Store
